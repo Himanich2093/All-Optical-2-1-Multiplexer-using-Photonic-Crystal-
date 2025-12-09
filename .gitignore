@@ -1,0 +1,18 @@
+# Ignore heavy folders
+Calculations/
+Result Pics/
+Reference Papers/
+
+# Common heavy/sim files (just in case)
+*.lsf
+*.ldf
+*.fsp
+*.raw
+*.mat
+*.fld
+*.inp
+*.tmp
+*.log
+*.zip
+*.rar
+*.7z
